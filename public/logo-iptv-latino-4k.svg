@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 64" width="380" height="64" role="img" aria-label="IPTV Latino 4K">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a3c"/><stop offset=".55" stop-color="#e11d48"/><stop offset="1" stop-color="#a4133c"/></linearGradient></defs>
+  <rect x="2" y="4" width="56" height="56" rx="16" fill="url(#g)"/>
+  <path d="M24 18 L46 32 L24 46 Z" fill="#fff"/>
+  <circle cx="50" cy="14" r="4" fill="#ffa51f"/>
+  <text x="70" y="30" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" fill="#7f1d2d" letter-spacing="1">IPTV LATINO</text>
+  <text x="70" y="52" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#ff5a3c" letter-spacing="6">4K EN ESPAÑOL</text>
+</svg>
